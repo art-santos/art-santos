@@ -10,5 +10,5 @@
 
 ### Projects
 <!-- BLOG-POST-LIST:START -->
- <a target="_blank" href="https://cliuse.me/medium/@arthursantos_/0">
+ <a target="_blank" href="https://cliuse.me/medium/@arthursantos_/0">CLI USE </a>
 
