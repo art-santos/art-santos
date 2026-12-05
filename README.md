@@ -8,10 +8,7 @@
 <a href="https://medium.com/@arthursantos_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@arthursantos_" height="30" width="40" /></a>
 </p>
 
-### Posts
+### Projects
 <!-- BLOG-POST-LIST:START -->
- <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@arthursantos_/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@arthursantos_/0" alt="Recent Article 0"> 
-<!-- BLOG-POST-LIST:END -->
-<br></br>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=art-santos&show_icons=true&locale=en&layout=compact" alt="art-santos" /></p>
-<br></br> 
+ <a target="_blank" href="https://cliuse.me/medium/@arthursantos_/0">
+
